@@ -5,12 +5,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://ironbabatekkral.github.io",
+      "destination": "https://ironmid.github.io",
       "permanent": true
     },
     {
       "source": "/((?!api).*)",
-      "destination": "https://ironbabatekkral.github.io/$1",
+      "destination": "https://ironmid.github.io/$1",
       "permanent": true
     }
   ],

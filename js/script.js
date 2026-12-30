@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     document.getElementById('githubBtn')?.addEventListener('click', () => {
-        window.open('https://github.com/ironbabatekkral', '_blank');
+        window.open('https://github.com/ironmid', '_blank');
     });
 
     document.getElementById('discordBtn')?.addEventListener('click', () => {
@@ -543,7 +543,7 @@ function initMobileMenu() {
 // ============================================
 async function loadProjects() {
     try {
-        const response = await fetch('https://api.github.com/users/ironbabatekkral/repos?sort=updated&per_page=6');
+        const response = await fetch('https://api.github.com/users/ironmid/repos?sort=updated&per_page=6');
         const repos = await response.json();
         const container = document.getElementById('projectsGrid');
 

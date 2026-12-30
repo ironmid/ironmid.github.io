@@ -39,7 +39,7 @@ This site uses a secure serverless function to log all activities to Telegram:
 ```bash
 TELEGRAM_BOT_TOKEN=your_bot_token_here
 TELEGRAM_CHAT_ID=your_chat_id_here
-ALLOWED_ORIGIN=https://ironbabatekkral.github.io
+ALLOWED_ORIGIN=https://ironmid.github.io
 ```
 
 ### 2. Deploy to Vercel
@@ -77,7 +77,7 @@ Check Telegram for the message! 🎉
 ━━━━━━━━━━━━━━━━
 📅 Tarih: 26.10.2024 18:32:19
 📄 Sayfa: Iron's Page
-🔗 URL: https://ironbabatekkral.github.io/
+🔗 URL: https://ironmid.github.io/
 🎯 Olay: PAGE VIEW
 🌍 IP Adresi: 185.123.45.67
 💻 Desktop (Chrome)
@@ -99,4 +99,4 @@ MIT License
 
 ---
 
-Made with ❤️ by [Iron](https://github.com/ironbabatekkral)
+Made with ❤️ by [Iron](https://github.com/ironmid)

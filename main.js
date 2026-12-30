@@ -727,7 +727,7 @@
     async fetchRepos() {
       try {
         this.repoGrid.innerHTML = '<div class="repo-loading-skel">DATA TRANSMISSION IN PROGRESS...</div>';
-        const res = await fetch('https://api.github.com/users/ironbabatekkral/repos?sort=updated&per_page=6');
+        const res = await fetch('https://api.github.com/users/ironmid/repos?sort=updated&per_page=6');
         const repos = await res.json();
 
         this.repoGrid.innerHTML = '';
@@ -753,12 +753,12 @@
           <div class="terminal-repo-card">
             <h4>CircuitPython-TR-Keyboard-Fix</h4>
             <p>Raspberry Pi Pico BadUSB Turkish Q keyboard payload fix.</p>
-            <a href="https://github.com/ironbabatekkral/CircuitPython-TR-Keyboard-Fix" target="_blank">GÖRÜNTÜLE &rarr;</a>
+            <a href="https://github.com/ironmid/CircuitPython-TR-Keyboard-Fix" target="_blank">GÖRÜNTÜLE &rarr;</a>
           </div>
           <div class="terminal-repo-card">
-            <h4>ironbabatekkral.github.io</h4>
+            <h4>ironmid.github.io</h4>
             <p>Personal Cyber Mecha Virtual Interface.</p>
-            <a href="https://github.com/ironbabatekkral/ironbabatekkral.github.io" target="_blank">GÖRÜNTÜLE &rarr;</a>
+            <a href="https://github.com/ironmid/ironmid.github.io" target="_blank">GÖRÜNTÜLE &rarr;</a>
           </div>
         `;
       }
